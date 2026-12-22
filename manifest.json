@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "1.8.8",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.8/SmartVisionTTS-1.8.8.apk",
-  "sizeBytes": 92693601,
-  "sha256": "d41b76c4e153401de0577f979ae7ed5f208c6dd8110ae298031104ab7f91a6a0",
-  "notes": "Diagnose engine now prints the voice contract answers the system asks for, and downloaded voices are offered to the system.",
+  "versionCode": 26,
+  "versionName": "1.8.9",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.9/SmartVisionTTS-1.8.9.apk",
+  "sizeBytes": 92696373,
+  "sha256": "069d2ea63cbd290988e60b18026489ced0f0f705b6878385aa3ff76cfdaea83f",
+  "notes": "Records what the system asks the engine, self-tests the engine from inside the app, and downloads every voice at once.",
   "mandatory": true
 }
