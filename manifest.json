@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.8.4",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.4/SmartVisionTTS-1.8.4.apk",
-  "sizeBytes": 92688417,
-  "sha256": "c64772a01dba54eb10db62aab33dec0b8c090e3ecbcf2f1120d4cd371b02142a",
-  "notes": "One-time setup: choose your languages and a voice for each. Only those are listed, best voice first.",
+  "versionCode": 22,
+  "versionName": "1.8.5",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.5/SmartVisionTTS-1.8.5.apk",
+  "sizeBytes": 92688501,
+  "sha256": "ab93b4b8b7de196651de50b2a9fc0d1ff0de2799db99464cd711fb4efadaf356",
+  "notes": "The engine now appears in Settings - Text-to-speech, so TalkBack and other apps can select it.",
   "mandatory": true
 }
