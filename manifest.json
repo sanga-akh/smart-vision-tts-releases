@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "1.8.0",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.0/SmartVisionTTS-1.8.0.apk",
+  "versionCode": 18,
+  "versionName": "1.8.1",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.1/SmartVisionTTS-1.8.1.apk",
   "sizeBytes": 92678285,
-  "sha256": "604ea5aee01f9dabf92fba0975438a3ed4693578c48948a1047bb6442e54c50f",
-  "notes": "Kokoro Hindi voices (Kavya, Nandini, Arjun, Vikram) available as a 185 MB download; the research-only English pack is withdrawn.",
+  "sha256": "e472426b39624dcf689d545b0c30ce551ecb0c816159e27031593ea44a3919c2",
+  "notes": "Kokoro Hindi voices (Kavya, Nandini, Arjun, Vikram) available as a 185 MB download; memory check fixed so they load on phones with room.",
   "mandatory": true
 }
