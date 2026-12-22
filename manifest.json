@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "1.7.0",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.7.0/SmartVisionTTS-1.7.0.apk",
-  "sizeBytes": 92676969,
-  "sha256": "3c5ba5e4ad8c50371d53f24095cda43a017f604a6c4689e15d725b40efab6f4b",
-  "notes": "Startup stripped to the bone with a startup breadcrumb file; updater rebuilt to match Accessible Study Hub.",
+  "versionCode": 17,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.0/SmartVisionTTS-1.8.0.apk",
+  "sizeBytes": 92678285,
+  "sha256": "604ea5aee01f9dabf92fba0975438a3ed4693578c48948a1047bb6442e54c50f",
+  "notes": "Kokoro Hindi voices (Kavya, Nandini, Arjun, Vikram) available as a 185 MB download; the research-only English pack is withdrawn.",
   "mandatory": true
 }
