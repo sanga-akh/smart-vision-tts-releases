@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.2/SmartVisionTTS-1.8.2.apk",
-  "sizeBytes": 92681597,
-  "sha256": "d7e3da6d86dbdaceefd9591790d9a5342ddde279dd0208f93eb12ef7205ab6b2",
-  "notes": "Voice packs install correctly now and are listed with their size; automatic language switching; twelve Kokoro voices in the Hindi and English pack.",
+  "versionCode": 20,
+  "versionName": "1.8.3",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.3/SmartVisionTTS-1.8.3.apk",
+  "sizeBytes": 92684865,
+  "sha256": "0b82a95c6613efac6aedfcacb37e5c2c371ae5a37e2182383d526f09061253ef",
+  "notes": "Listen restored on every voice; the app now says on screen why a voice did not speak.",
   "mandatory": true
 }
