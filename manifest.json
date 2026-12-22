@@ -1,9 +1,9 @@
 {
-  "app": "Smart Vision TTS",
-  "package": "com.accessibleknowledgehub.smartvisiontts",
-  "latest": "1.0.0",
-  "versionCode": 1,
-  "apk": "SmartVisionTTS-1.0.0.apk",
-  "minSdk": 24,
-  "notes": "First build: bundled offline voices for Hindi, English and 11 more Indian languages, mixed-script reading, settings, in-app update."
+  "versionCode": 13,
+  "versionName": "1.5.1",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.5.1/SmartVisionTTS-1.5.1.apk",
+  "sizeBytes": 134408286,
+  "sha256": "6123fd36844e0a37999efb8dfdc1e774670d2d5c9927c89234dc831382b0c5c9",
+  "notes": "Crash log, Accessible Study Hub style updater, engine init guard",
+  "mandatory": false
 }
