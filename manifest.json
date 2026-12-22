@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.8.6",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.6/SmartVisionTTS-1.8.6.apk",
-  "sizeBytes": 92691921,
-  "sha256": "cc7e83cfee2b310e84f44cc710de0d2a2dc830fb03ccff15de90c0e0c9fcabf1",
-  "notes": "Adds Diagnose engine: what the system sees of this engine, and a test that binds it by package name.",
+  "versionCode": 24,
+  "versionName": "1.8.7",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.7/SmartVisionTTS-1.8.7.apk",
+  "sizeBytes": 92692589,
+  "sha256": "e81d9aecc8faadf07e988d1ba189343fe17b36c34fe9d0083e493f171dd046bd",
+  "notes": "The engine now carries the default category the system requires before it lists a speech engine.",
   "mandatory": true
 }
