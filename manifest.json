@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "1.8.3",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.3/SmartVisionTTS-1.8.3.apk",
-  "sizeBytes": 92684865,
-  "sha256": "0b82a95c6613efac6aedfcacb37e5c2c371ae5a37e2182383d526f09061253ef",
-  "notes": "Listen restored on every voice; the app now says on screen why a voice did not speak.",
+  "versionCode": 21,
+  "versionName": "1.8.4",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.4/SmartVisionTTS-1.8.4.apk",
+  "sizeBytes": 92688417,
+  "sha256": "c64772a01dba54eb10db62aab33dec0b8c090e3ecbcf2f1120d4cd371b02142a",
+  "notes": "One-time setup: choose your languages and a voice for each. Only those are listed, best voice first.",
   "mandatory": true
 }
