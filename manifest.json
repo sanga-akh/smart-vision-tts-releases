@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "1.6.0",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.6.0/SmartVisionTTS-1.6.0.apk",
-  "sizeBytes": 92674321,
-  "sha256": "703ebffd74be02618ca14f03e89e04615babd5c0832afc6332df77772a56a22d",
-  "notes": "Licence compliance: research-only voices held back; private crash log",
-  "mandatory": false
+  "versionCode": 16,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.7.0/SmartVisionTTS-1.7.0.apk",
+  "sizeBytes": 92676969,
+  "sha256": "3c5ba5e4ad8c50371d53f24095cda43a017f604a6c4689e15d725b40efab6f4b",
+  "notes": "Startup stripped to the bone with a startup breadcrumb file; updater rebuilt to match Accessible Study Hub.",
+  "mandatory": true
 }
