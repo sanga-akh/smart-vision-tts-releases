@@ -1,9 +1,9 @@
 {
-  "versionCode": 26,
-  "versionName": "1.8.9",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.8.9/SmartVisionTTS-1.8.9.apk",
-  "sizeBytes": 92696373,
-  "sha256": "069d2ea63cbd290988e60b18026489ced0f0f705b6878385aa3ff76cfdaea83f",
-  "notes": "Records what the system asks the engine, self-tests the engine from inside the app, and downloads every voice at once.",
+  "versionCode": 27,
+  "versionName": "1.9.0",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.9.0/SmartVisionTTS-1.9.0.apk",
+  "sizeBytes": 92696705,
+  "sha256": "b8b531d72c3c1a3689fd000a418988c9f2f2db299e1b1476040c360dfac73ee3",
+  "notes": "Diagnose engine: one button, Send report, that shares the whole report so it can be sent without reading it.",
   "mandatory": true
 }
