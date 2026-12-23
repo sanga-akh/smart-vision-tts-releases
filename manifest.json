@@ -1,9 +1,9 @@
 {
-  "versionCode": 28,
-  "versionName": "1.9.1",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.9.1/SmartVisionTTS-1.9.1.apk",
-  "sizeBytes": 92697417,
-  "sha256": "0a042c6dc78c66fb95034abff472c35a848d16173fe66a847d3b4f19d1f27ba5",
-  "notes": "The engine now understands the three-letter language codes Android asks with, so its languages and voices are reported as available.",
+  "versionCode": 30,
+  "versionName": "1.9.3",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.9.3/SmartVisionTTS-1.9.3.apk",
+  "sizeBytes": 92699021,
+  "sha256": "ffe1c6cb1286283449a33c0c20d1edde0c2d898fbc088182f5fe5f5c6bbc2552",
+  "notes": "Audio path rebuilt: correct sample rate per voice, downloaded voices independent of the built-in engine, every synthesis step traced.",
   "mandatory": true
 }
