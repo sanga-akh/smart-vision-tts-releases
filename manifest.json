@@ -1,9 +1,9 @@
 {
-  "versionCode": 31,
-  "versionName": "1.10.0",
-  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.10.0/SmartVisionTTS-1.10.0.apk",
-  "sizeBytes": 92706613,
-  "sha256": "97266182fb0068b8162afcb769e77b6675628c95bd4f0f21c5ff8b93153c2f7f",
-  "notes": "Numbers are now read in the phone's own language: Bengali, Marathi, Telugu, Tamil, Gujarati, Kannada, Malayalam, Punjabi, Urdu, Odia and Assamese join Hindi and English, so a Bengali sentence with 42 is no longer read in English words. Hindi now has every number from 0 to 99 in its own form instead of being built up word by word. Per-app voices can now be given their own speed and pitch, and the app list is sorted by the name you hear. The pronunciation dictionary applies longer rules first (ISRO is no longer broken by a shorter IS rule), and rules can be imported from a text file or shared as a message.",
+  "versionCode": 32,
+  "versionName": "1.10.1",
+  "apkUrl": "https://github.com/sanga-akh/smart-vision-tts-releases/releases/download/v1.10.1/SmartVisionTTS-1.10.1.apk",
+  "sizeBytes": 92706669,
+  "sha256": "8f1d975e2d81a4dff48aa818ecf30e792cc1e4cd7473de3bbd8f451ae1db0238",
+  "notes": "Urdu now has a natural voice: a real Urdu model from Meta's MMS project, reading Urdu script, available as a 38 MB download from the Voices screen. I checked the old Urdu file first and it was not Urdu at all - its alphabet was Devanagari - so it has been dropped. The language list now says plainly when a language has only the built-in robotic voice and no natural one yet.",
   "mandatory": false
 }
